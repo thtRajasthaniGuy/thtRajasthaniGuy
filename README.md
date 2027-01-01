@@ -12,7 +12,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg" /><img src="./activity-light.svg" width="100%" alt="A year of commits" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thtRajasthaniGuy/thtRajasthaniGuy/output/snake-dark.svg" /><img src="https://ghchart.rshah.org/b5533c/thtRajasthaniGuy" width="100%" alt="My GitHub contributions over the last year" /></picture>
+<!-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thtRajasthaniGuy/thtRajasthaniGuy/output/snake-dark.svg" /><img src="https://ghchart.rshah.org/b5533c/thtRajasthaniGuy" width="100%" alt="My GitHub contributions over the last year" /></picture> -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./note-dark.svg" /><img src="./note-light.svg" width="100%" alt="I like understanding how things work under the hood and building useful products." /></picture>
 
