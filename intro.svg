@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
+<rect width="1200" height="190" rx="14" fill="#12172a"/>
+<text x="54" y="48" fill="#c4b5fd" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">A LITTLE ABOUT ME</text>
+<text x="54" y="91" fill="#f8fafc" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="650">I build mobile products. Now I’m learning to build intelligent ones.</text>
+<text x="54" y="128" fill="#c7c4d9" font-family="Inter,Arial,sans-serif" font-size="17">8 years in software engineering, primarily React Native and fintech.</text>
+<text x="54" y="157" fill="#c7c4d9" font-family="Inter,Arial,sans-serif" font-size="17">Currently exploring AI engineering: LLM apps, RAG, agents and on-device inference.</text>
+<circle cx="1100" cy="95" r="47" fill="none" stroke="#8b5cf6" stroke-width="2"/><circle cx="1100" cy="95" r="31" fill="none" stroke="#c4b5fd" stroke-opacity=".7"/><circle cx="1100" cy="95" r="8" fill="#a78bfa"/>
+</svg>

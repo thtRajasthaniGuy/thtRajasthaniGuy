@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118">
+<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs>
+<rect width="1200" height="118" rx="12" fill="#f7f7fb"/>
+<rect x="0" y="0" width="7" height="118" rx="3" fill="url(#line)"/>
+<text x="34" y="34" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#a78bfa">02  /  GOVIND MAHESHWARI</text>
+<text x="34" y="77" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="750" fill="#17172a">Selected work</text>
+<text x="1160" y="76" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="13" letter-spacing="1.4" fill="#65627a">PRODUCTS  /  EXPERIMENTS</text>
+<path d="M34 98H1160" stroke="#a78bfa" stroke-opacity=".28"/>
+</svg>
