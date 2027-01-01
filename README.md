@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./tools-dark.svg" /><img src="./tools-light.svg" width="100%" alt="Tools: React Native, React, TypeScript, JavaScript, Redux, Expo, Android, Python, Node.js, Docker, Git, Jest" /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg" /><img src="./activity-light.svg" width="100%" alt="A year of commits" /></picture>
+<!-- <picture><source media="(prefers-color-scheme: dark)" srcset="./activity-dark.svg" /><img src="./activity-light.svg" width="100%" alt="A year of commits" /></picture> -->
 
 <!-- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thtRajasthaniGuy/thtRajasthaniGuy/output/snake-dark.svg" /><img src="https://ghchart.rshah.org/b5533c/thtRajasthaniGuy" width="100%" alt="My GitHub contributions over the last year" /></picture> -->
 
