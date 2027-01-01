@@ -16,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./note-dark.svg" /><img src="./note-light.svg" width="100%" alt="I like understanding how things work under the hood and building useful products." /></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./hello-dark.svg" /><img src="./hello-light.svg" width="100%" alt="Say hello. Let’s build something meaningful." /></picture>
+<!-- <picture><source media="(prefers-color-scheme: dark)" srcset="./hello-dark.svg" /><img src="./hello-light.svg" width="100%" alt="Say hello. Let’s build something meaningful." /></picture> -->
 
 <p>
   <a href="https://www.linkedin.com/in/govind-maheshwari-75ab32b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="./linkedin-dark.svg" /><img src="./linkedin-light.svg" width="150" alt="LinkedIn" /></picture></a>
