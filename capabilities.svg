@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
-<rect width="1200" height="190" rx="14" fill="#111629"/>
-<g font-family="Inter,Arial,sans-serif">
-<g transform="translate(54 42)"><rect width="48" height="48" rx="12" fill="#31205b"/><path d="M15 12h18v24H15zM20 17h8M20 23h8M20 29h5" stroke="#c4b5fd" stroke-width="2" fill="none"/><text x="65" y="20" fill="#f8fafc" font-size="19" font-weight="700">Mobile engineering</text><text x="65" y="43" fill="#aaa7c7" font-size="14">React Native · TypeScript · Android</text></g>
-<g transform="translate(445 42)"><rect width="48" height="48" rx="12" fill="#31205b"/><path d="M24 10l14 8v16l-14 8-14-8V18zM10 18l14 8 14-8M24 26v16" stroke="#c4b5fd" stroke-width="2" fill="none"/><text x="65" y="20" fill="#f8fafc" font-size="19" font-weight="700">Applied AI</text><text x="65" y="43" fill="#aaa7c7" font-size="14">LLM applications · RAG · tool use</text></g>
-<g transform="translate(825 42)"><rect width="48" height="48" rx="12" fill="#31205b"/><path d="M14 24h20M24 14v20M16 16l16 16M32 16L16 32" stroke="#c4b5fd" stroke-width="2" fill="none"/><text x="65" y="20" fill="#f8fafc" font-size="19" font-weight="700">On-device AI</text><text x="65" y="43" fill="#aaa7c7" font-size="14">Local inference · privacy · efficiency</text></g>
-<path d="M54 130H1146" stroke="#a78bfa" stroke-opacity=".25"/>
-<text x="54" y="158" fill="#c4b5fd" font-size="13" letter-spacing="2">PROBLEM SOLVING</text><text x="380" y="158" fill="#c4b5fd" font-size="13" letter-spacing="2">PRODUCT THINKING</text><text x="720" y="158" fill="#c4b5fd" font-size="13" letter-spacing="2">CONTINUOUS LEARNING</text>
-</g></svg>

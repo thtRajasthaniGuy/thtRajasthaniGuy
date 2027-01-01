@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
-<defs><linearGradient id="g"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient></defs>
-<rect width="1200" height="90" rx="14" fill="#0b1020"/><path d="M0 0H1200" stroke="url(#g)" stroke-width="3"/>
-<text x="600" y="54" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="650" fill="#f8fafc">Let’s build something meaningful.</text>
-</svg>

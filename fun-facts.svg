@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
-<rect width="1200" height="170" rx="14" fill="#111629"/>
-<text x="42" y="43" fill="#c4b5fd" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">A NOTE FROM THE BUILDER</text>
-<text x="42" y="83" fill="#f8fafc" font-family="Inter,Arial,sans-serif" font-size="20">I like understanding how things work under the hood — then building something useful with that knowledge.</text>
-<text x="42" y="119" fill="#aaa7c7" font-family="Inter,Arial,sans-serif" font-size="16">Currently balancing production-grade mobile engineering with the deep rabbit hole of AI engineering.</text>
-<text x="1150" y="148" text-anchor="end" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="2">STAY CURIOUS.</text>
-</svg>
